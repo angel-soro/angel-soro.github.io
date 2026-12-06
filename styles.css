@@ -22,10 +22,10 @@ small{font-size:10px;color:var(--muted);letter-spacing:.1em;line-height:1.6}
 .entries span{position:absolute;right:10px;bottom:29px;font-size:18px}
 footer{padding:30px 5vw 50px;font-size:11px;color:var(--muted)}
 .page{max-width:1120px;margin:72px auto;padding:0 5vw}
-.page h1,.page-content h1{font-family:'Libre Baskerville',Georgia,serif;font-size:32px;font-weight:400;line-height:1.25;margin:0 0 32px}
+.page h1,.page-content h1{font-family:'Libre Baskerville',Georgia,serif;font-size:29px;font-weight:400;line-height:1.25;margin:0 0 32px}
 .page-content{max-width:1120px;margin:72px auto;padding:0 5vw}
 .bio-content{max-width:1000px;margin:82px auto 100px;padding:0 8vw;font-family:'Libre Baskerville',Georgia,serif}
-.bio-content h1{font-size:36px;line-height:1.25;margin:0 0 48px;letter-spacing:0}
+.bio-content h1{font-size:32px;line-height:1.25;margin:0 0 48px;letter-spacing:0}
 .bio-content section{margin:0 0 42px}
 .bio-content h2{font-family:Inter,Arial,sans-serif;font-size:16px;font-weight:500;letter-spacing:.06em;color:#66615a;margin:0 0 22px}
 .bio-content p{font-size:17px;line-height:1.95;letter-spacing:.005em;margin:0 0 1.55em;text-align:left;max-width:780px}
@@ -58,9 +58,9 @@ footer{padding:30px 5vw 50px;font-size:11px;color:var(--muted)}
  .entries{grid-template-columns:1fr}
  .entries a,.entries a+a{padding:25px 35px 28px 0;border-left:0}
  .page,.page-content{margin-top:55px}
- .page h1,.page-content h1{font-size:26px;margin-bottom:25px}
+ .page h1,.page-content h1{font-size:24px;margin-bottom:25px}
  .bio-content{padding:0 7vw;margin:58px auto 75px}
- .bio-content h1{font-size:29px;margin-bottom:35px}
+ .bio-content h1{font-size:27px;margin-bottom:35px}
  .bio-content p{font-size:16px;line-height:1.9}
  .item,.topic-section .item{grid-template-columns:1fr 25px;gap:8px}
  .item .date{grid-column:1/-1}
@@ -79,3 +79,7 @@ nav a[href$="../reportatges.html"]{display:none!important}
    encapçalaments de biografia més visibles; anys més llegibles. */
 .year-tab{font-size:.9rem!important}
 .music-date{font-size:.8rem!important}
+
+/* Desembre 2026: reducció discreta dels títols de les pàgines interiors */
+.page h1,.page-content h1{letter-spacing:-.015em}
+@media(max-width:600px){.page h1,.page-content h1{font-size:23px}.bio-content h1{font-size:26px}}
