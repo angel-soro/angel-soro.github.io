@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Música · Àngel Soro-Jiménez</title>
+<title>Música i activitat cultural | Àngel Soro-Jiménez</title>
 <link rel="stylesheet" href="styles.css">
 <style>
 .year-tabs{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;margin:0 0 42px;padding:0;border:0}
@@ -21,15 +21,35 @@
 .music-item li{margin-bottom:12px}
 @media(max-width:700px){.music-item{grid-template-columns:1fr;gap:8px}}
 </style>
+
+  <meta name="description" content="Arxiu musical d’Àngel Soro-Jiménez.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://angel-soro.github.io/concerts.html">
+  <link rel="icon" type="image/svg+xml" href="https://angel-soro.github.io/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ca_ES">
+  <meta property="og:site_name" content="Àngel Soro-Jiménez">
+  <meta property="og:title" content="Música i activitat cultural | Àngel Soro-Jiménez">
+  <meta property="og:description" content="Arxiu musical d’Àngel Soro-Jiménez.">
+  <meta property="og:url" content="https://angel-soro.github.io/concerts.html">
+  <meta property="og:image" content="https://angel-soro.github.io/portada.png">
+  <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Ves al contingut</a>
 <header>
-<a class="brand" href="index.html">Àngel Soro-Jiménez</a>
-<nav>
-<a href="biografia.html">BIOGRAFIA</a><a href="concerts.html">MÚSICA</a><a href="articles.html">ARTICLES</a><a href="reportatges.html">REPORTATGES</a><a href="entrevistes.html">ENTREVISTES</a><a href="investigacio.html">INVESTIGACIÓ</a><a href="premsa.html">PREMSA</a><a href="contacte.html">CONTACTE</a>
-</nav>
+<h1 class="brand"><a href="index.html">Àngel Soro-Jiménez</a></h1>
+<nav aria-label="Navegació principal">
+      <a href="biografia.html">BIOGRAFIA</a>
+      <a href="concerts.html">MÚSICA</a>
+      <a href="articles.html">ARTICLES</a>
+      <a href="entrevistes.html">ENTREVISTES</a>
+      <a href="investigacio.html">INVESTIGACIÓ</a>
+      <a href="premsa.html">PREMSA</a>
+      <a href="contacte.html">CONTACTE</a>
+    </nav>
 </header>
-<main class="page">
+<main id="main-content" class="page">
 <h1>Música</h1>
 <div class="year-tabs" aria-label="Arxiu de poesia i música">
 <button class="year-tab active" type="button" data-year="poesia-1996-1998"><span>1996–1998</span><small>Poesia</small></button>
@@ -212,5 +232,6 @@ if (hash && document.getElementById(hash)) {
   document.querySelectorAll('.archive').forEach(function(section){section.classList.toggle('active', section.id === hash);});
 }
 </script>
+<footer>© Àngel Soro-Jiménez</footer>
 </body>
 </html>

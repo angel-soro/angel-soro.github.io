@@ -1,0 +1,43 @@
+REVISIÓ FINAL DE LA WEB — ÀNGEL SORO-JIMÉNEZ
+
+Aquest paquet conté els fitxers revisats per substituir o afegir al repositori GitHub Pages.
+
+FITXERS PRINCIPALS QUE CAL SUBSTITUIR:
+index.html
+styles.css
+biografia.html
+concerts.html
+articles.html
+entrevistes.html
+investigacio.html
+premsa.html
+contacte.html
+
+FITXERS ANTICS QUE ES CONSERVEN:
+article.html
+articles (1).html
+articles-2015-2016-2017.html
+articles_actualitzat_2021.html
+concerts_actualitzat.html
+investigacio (1).html
+reportatges.html
+
+Aquests fitxers antics no s'esborren: es marquen perquè els cercadors no els indexin com si fossin pàgines principals duplicades. Els reportatges continuen a entrevistes.html.
+
+FITXERS NOUS:
+sitemap.xml
+robots.txt
+favicon.svg
+
+No cal tornar a pujar portada.png: no s'ha modificat.
+
+IMPORTANT:
+1. Descomprimeix aquest ZIP.
+2. Puja els fitxers a l'arrel del repositori angel-soro.github.io, a la branca main.
+3. Quan GitHub pregunti si vols substituir els fitxers amb el mateix nom, confirma-ho.
+4. No pugis aquest fitxer d'instruccions.
+
+El SEO i les adreces canòniques d'aquest paquet encara apunten a https://angel-soro.github.io/.
+Quan es triï el domini definitiu, caldrà actualitzar les adreces canòniques, Open Graph, sitemap.xml i robots.txt abans de donar-lo d'alta als cercadors.
+
+El contingut editorial dels articles, la biografia, la música, les entrevistes, la investigació i la premsa s'ha conservat. No s'han inventat entrades ni enllaços nous.
