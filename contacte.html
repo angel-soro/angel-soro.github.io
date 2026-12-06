@@ -16,7 +16,11 @@
 .contact-form button:hover{opacity:.65}
 .contact-note{font-size:.78rem;opacity:.65;margin-top:12px}
 .contact-space{height:35px}
-@media(max-width:900px){.contact-cover{width:92%;height:150px;margin-top:28px}.contact-space{height:220px}}
+@media(max-width:900px){
+  .contact-cover{width:92%;height:150px;margin-top:28px}
+  .contact-space{height:30px}
+  .contact-form{width:88%;margin-top:30px}
+}
 </style>
 </head>
 <body>
@@ -36,7 +40,8 @@
 <main>
 <div class="contact-cover"><img src="portada.png" alt="Muntanyes entre la boira"></div>
 <div class="contact-space" aria-hidden="true"></div>
-<form class="contact-form" action="https://formspree.io/f/REEMPLAZA_AQUEST_ID" method="POST">
+<form class="contact-form" action="https://formspree.io/f/xgayepra" method="POST">
+  <input type="hidden" name="_subject" value="Nou missatge des de la web Àngel Soro-Jiménez">
   <label for="email">Correu electrònic</label>
   <input id="email" name="email" type="email" autocomplete="email" required placeholder="El teu correu electrònic">
   <label for="message">Comentari</label>
