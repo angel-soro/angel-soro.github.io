@@ -16,6 +16,8 @@
 .contact-form button:hover{opacity:.65}
 .contact-note{font-size:.78rem;opacity:.65;margin-top:12px}
 .contact-space{height:35px}
+/* Camp ocult antirobots per a Formspree */
+.contact-form .honeypot{position:absolute!important;left:-5000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
 @media(max-width:900px){
   .contact-cover{width:92%;height:150px;margin-top:28px}
   .contact-space{height:30px}
@@ -42,6 +44,10 @@
 <div class="contact-space" aria-hidden="true"></div>
 <form class="contact-form" action="https://formspree.io/f/xgayepra" method="POST">
   <input type="hidden" name="_subject" value="Nou missatge des de la web Àngel Soro-Jiménez">
+  <div class="honeypot" aria-hidden="true">
+    <label for="_gotcha">Deixa aquest camp buit</label>
+    <input id="_gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+  </div>
   <label for="email">Correu electrònic</label>
   <input id="email" name="email" type="email" autocomplete="email" required placeholder="El teu correu electrònic">
   <label for="message">Comentari</label>
