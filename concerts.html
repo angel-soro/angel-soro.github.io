@@ -6,8 +6,8 @@
 <title>Música · Àngel Soro-Jiménez</title>
 <link rel="stylesheet" href="styles.css">
 <style>
-.year-tabs{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;margin:0 0 42px;padding:0;border:0}
-.year-tab{font:inherit;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:inherit;background:none;border:0;padding:0;cursor:pointer;display:inline-block;line-height:1.35}
+.year-tabs{display:flex;flex-wrap:nowrap;gap:clamp(12px,1.6vw,20px);align-items:flex-start;margin:0 0 42px;padding:0 0 8px;border:0;white-space:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.year-tab{font:inherit;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:inherit;background:none;border:0;padding:0;cursor:pointer;display:inline-block;line-height:1.35;flex:0 0 auto;white-space:nowrap}
 .year-tab.active{text-decoration:none;font-weight:600}
 .year-tab small{display:block;font-size:.62rem;letter-spacing:.04em;text-transform:none;font-weight:400;margin-top:3px}
 .year-tab:hover{text-decoration:none;opacity:.7}
